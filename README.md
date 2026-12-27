@@ -1,4 +1,5 @@
 # HealthBot AI: AI-Driven Public Health Chatbot for Disease Awareness
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-HealthBot%20AI-22C55E?style=for-the-badge&logo=railway&logoColor=white)](https://healthbot-ai-production.up.railway.app/)
 
 A modular, verified AI health-awareness chatbot engineered with Knowledge Base Ingestion, Vector Database Semantic Search, Safety/Emergency Escalation Guardrails, Groq-powered RAG Response Generation, and a FastAPI Delivery Backend with an Admin Dashboard.
 
